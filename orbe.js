@@ -10,7 +10,7 @@
   const energyOf = (i, t) => i === 0 ? .14 : i === 1 ? .62 + .16 * Math.sin(3.1 * t) : i === 2 ? .5 + .5 * Math.sin(2.4 * t) ** 2 : .26;
   const plan = [[0, 2400], [1, 6000], [2, 3500], [3, 3500]];
   let cur = 0;
-  const setState = i => { cur = i; st.textContent = S[i].txt; hero.style.setProperty("--tone", S[i].tone); };
+  const setState = i => { cur = i; st.textContent = S[i].txt; hero.style.setProperty("--tone", S[i].tone); document.body.style.setProperty("--tone", S[i].tone); };
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   const gl = cv.getContext("webgl", { antialias: false, premultipliedAlpha: false });
