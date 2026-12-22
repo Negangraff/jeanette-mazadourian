@@ -305,11 +305,11 @@ document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
 document.getElementById("copy").onclick=()=>{navigator.clipboard.writeText("jeanettemazadourian@gmail.com");const t=document.getElementById("toast");t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200)};
 </script>
 <svg class="wires" id="wires" aria-hidden="true"></svg>
-<script src="orbe.js"></script>
-<script src="circuito.js"></script>
-<script src="beam.js"></script>
-<script src="scramble.js"></script>
-<script src="deck.js"></script>
+<script src="orbe.js?v=2027"></script>
+<script src="circuito.js?v=2027"></script>
+<script src="beam.js?v=2027"></script>
+<script src="scramble.js?v=2027"></script>
+<script src="deck.js?v=2027"></script>
 <script>(()=>{const x=document.querySelector('.xp');if(!x)return;const f=x.querySelector('.fill'),rows=[...x.querySelectorAll('.xp-row')];
 const up=()=>{const r=x.getBoundingClientRect(),m=innerHeight*.6,h=Math.max(0,Math.min(r.height,m-r.top));f.style.height=h+'px';
 rows.forEach(w=>w.classList.toggle('lit',w.getBoundingClientRect().top+30<=m))};addEventListener('scroll',up,{passive:true});addEventListener('resize',up);up()})();</script>

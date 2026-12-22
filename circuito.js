@@ -10,7 +10,7 @@
   const timers = cols.map(() => performance.now() + 800 + Math.random() * 1500);
 
   const route = () => {
-    const docH = document.documentElement.scrollHeight, docW = document.documentElement.clientWidth;
+    svg.style.height = "0px"; const docH = document.querySelector("footer").getBoundingClientRect().bottom + scrollY, docW = document.documentElement.clientWidth;
     svg.setAttribute("viewBox", `0 0 ${docW} ${docH}`); svg.style.height = docH + "px";
     packets.forEach(k => k.g.remove()); packets = [];
     svg.innerHTML = ""; paths = [];
