@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeanette Mazadourian — Diseñadora gráfica y digital | Portfolio 2026</title>
+<meta name="description" content="Portfolio de Jeanette Mazadourian, diseñadora gráfica y digital en Málaga. Branding, diseño web, landing pages y contenido con IA.">
+<style>
+@font-face{font-family:Bebas;src:url(fonts/bebas-neue-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Poppins;font-weight:300;src:url(fonts/poppins-latin-300-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Poppins;font-weight:400;src:url(fonts/poppins-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Poppins;font-weight:700;src:url(fonts/poppins-latin-700-normal.woff2) format("woff2");font-display:swap}
+:root{--neon:#E3FD20;--ink:#141413;--ink2:#1e1e1c;--txt:#f2f2ee;--mut:#a3a39c;--line:#2e2e2b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{position:relative;background:var(--ink);color:var(--txt);font:400 16px/1.6 Poppins,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+/* nav */
+header{position:fixed;top:14px;left:0;right:0;z-index:20}
+.nav{display:flex;align-items:center;gap:20px;background:rgba(20,20,19,.75);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;padding:10px 10px 10px 22px;max-width:1080px;margin:0 auto}
+.nav .me{font-weight:700;white-space:nowrap}
+.nav .me small{display:block;font-weight:300;font-size:11px;color:var(--mut);line-height:1}
+.nav nav{display:flex;gap:22px;margin-left:auto;font-size:14px;color:var(--mut)}
+.nav nav a:hover{color:var(--neon)}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 22px;font-weight:700;font-size:14px;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.neon{background:var(--neon);color:var(--ink)}
+.btn.ghost{border:1px solid var(--line);color:var(--txt)}.hero .btn.ghost{background:rgba(10,10,9,.72);border-color:#3a3a36;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+/* hero */
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;position:relative;padding:120px 24px 60px;
+ background-image:radial-gradient(circle,#2a2a27 1px,transparent 1px);background-size:26px 26px}
+.blobold{position:absolute;width:min(46vw,440px);aspect-ratio:1;border-radius:46% 54% 42% 58%/55% 45% 55% 45%;
+ background:radial-gradient(circle at 35% 30%,#f4ff9a,var(--neon) 40%,#7d8c00 100%);filter:blur(2px);opacity:.9;
+ animation:morph 12s ease-in-out infinite;top:50%;left:50%;translate:-50% -58%}
+@keyframes morph{50%{border-radius:58% 42% 55% 45%/42% 58% 42% 58%;rotate:20deg}}
+.hero-in{position:relative;z-index:3;pointer-events:none}.hero-in a{pointer-events:auto}
+@property --tone{syntax:"<color>";inherits:true;initial-value:#8fb4ff}
+.hero{background:#040406;overflow:hidden;--tone:#8fb4ff;transition:--tone .7s}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:140px;background:linear-gradient(transparent,var(--ink));pointer-events:none}
+#orb{position:absolute;inset:0;width:100%;height:100%;cursor:pointer}
+.orbfb{position:absolute;left:50%;top:42%;width:min(64vw,420px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle at 40% 35%,var(--tone),transparent 70%);display:none}
+.nogl .orbfb{display:block}.nogl #orb{display:none}
+.grain{position:absolute;inset:-50%;opacity:.07;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.status{margin-top:18px;display:inline-flex;align-items:center;gap:10px;font-size:14px;color:rgba(242,242,245,.62);border:1px solid #2e2e2b;border-radius:999px;padding:7px 16px;background:rgba(4,4,6,.5);backdrop-filter:blur(8px)}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--tone);box-shadow:0 0 12px var(--tone)}
+.kicker{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--mut)}
+h1{font-family:Bebas,Impact,sans-serif;font-weight:400;font-size:clamp(64px,13vw,190px);line-height:.85;letter-spacing:.01em;margin:18px 0 6px;color:#fff;text-shadow:0 4px 40px rgba(0,0,0,.55)}
+.year{font-family:Bebas;font-size:clamp(28px,4vw,48px);color:var(--neon);-webkit-text-stroke:0}
+.hero p.lead{max-width:600px;margin:22px auto 30px;color:#fff;font-size:18px;font-weight:500;text-shadow:0 1px 3px rgba(0,0,0,.9),0 2px 18px rgba(0,0,0,.8);text-wrap:balance}.hero p.lead b{color:var(--neon)}
+.hero .ctas{display:flex;position:relative;gap:12px;justify-content:center;flex-wrap:wrap}
+/* sections */
+section{padding:110px 0}
+.label{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--neon);margin-bottom:14px}
+h2{font-family:Bebas;font-weight:400;font-size:clamp(44px,7vw,88px);line-height:.95;margin-bottom:26px}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:start}
+.about p{color:#d6d6cf;margin-bottom:16px;font-size:17px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fact{border:1px solid var(--line);border-radius:18px;padding:20px;background:var(--ink2)}
+.fact b{font-family:Bebas;font-weight:400;font-size:44px;color:var(--neon);display:block;line-height:1}
+.fact span{font-size:13px;color:var(--mut)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tools span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:#d6d6cf}
+/* filter + grid */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:34px}
+.filters button{font:inherit;font-size:14px;background:none;border:1px solid var(--line);color:var(--txt);border-radius:999px;padding:8px 18px;cursor:pointer}
+.filters button.on{background:var(--neon);color:var(--ink);border-color:var(--neon);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.card{display:block;border-radius:22px;overflow:hidden;background:var(--ink2);border:1px solid var(--line);transition:transform .3s,border-color .3s}
+.card:hover{transform:translateY(-6px);border-color:var(--neon)}
+.card .ph{aspect-ratio:16/10;overflow:hidden}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover img{transform:scale(1.05)}
+.card .info{padding:20px 22px 24px}
+.card h3{font-family:Bebas;font-weight:400;font-size:32px;line-height:1;display:flex;justify-content:space-between;gap:10px}
+.card h3{align-items:center}.go{flex:none;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--txt);transition:background .3s,color .3s,border-color .3s,transform .3s}.card:hover .go{background:var(--neon);border-color:var(--neon);color:var(--ink);transform:translateX(4px)}
+.card p{color:var(--mut);font-size:14px;margin:6px 0 12px}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tags span{font-size:11px;text-transform:uppercase;letter-spacing:.08em;background:#2a2a27;border-radius:999px;padding:4px 10px;color:#d6d6cf}
+.card.hide{display:none}
+.card.big{grid-column:span 2}.card.big .ph{aspect-ratio:21/9}
+.aboutcard{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;padding:24px 0}
+.aboutcard p{color:#d6d6cf;font-size:17px;margin-bottom:28px}
+.h2s{font-size:clamp(40px,5vw,64px)}
+.ctas2{display:flex;gap:12px;flex-wrap:wrap}
+.stack{display:grid;gap:16px}
+.box{border:1px solid var(--line);border-radius:20px;padding:20px;background:var(--ink)}
+.bl{font-size:12px;letter-spacing:.25em;text-transform:uppercase;color:var(--mut);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-size:14px}
+.chips .hl{border-color:var(--neon);color:var(--neon)}
+section.div{overflow-x:clip;padding:90px 0;border-top:1px solid var(--line)}
+.dhead{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:end;margin-bottom:40px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.dhead h2{margin:0}.dhead p{color:var(--mut)}
+.num{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--neon);margin-bottom:10px}
+@media (max-width:860px){.aboutcard{grid-template-columns:1fr;padding:28px}.dhead{grid-template-columns:1fr;gap:12px}}
+.aboutcard{grid-template-columns:1fr!important}
+.langs{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:22px}.langs .bl{margin:0 6px 0 0}
+.langs .hl{border:1px solid var(--neon);color:var(--neon);border-radius:10px;padding:5px 12px;font-size:13px}
+@property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
+.circ{margin-bottom:24px;position:relative;border-radius:22px;border:0;background:radial-gradient(ellipse at 50% 100%,rgba(227,253,32,.07),transparent 60%),var(--ink);padding:26px 22px 0;overflow:hidden}
+.circ::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,#2e2e2b 1px,transparent 1px);background-size:16px 16px;-webkit-mask:radial-gradient(ellipse 70% 60% at 50% 50%,#000,transparent);mask:radial-gradient(ellipse 70% 60% at 50% 50%,#000,transparent);pointer-events:none}
+.cols{position:relative;z-index:3;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start}
+.col{position:relative;font:inherit;color:var(--txt);text-align:left;background:var(--ink2);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:6px;cursor:pointer;transition:border-color .3s,opacity .3s}
+.col .bl{color:var(--c);margin-bottom:6px}
+.tl{font-size:14px;padding:7px 10px;border-radius:9px;background:#141413;border:1px solid var(--line)}
+.col:hover,.col:focus-visible{border-color:var(--c)}.col:focus-visible{outline:2px solid var(--c);outline-offset:3px}
+.circ.f .col:not(.on){opacity:.45}
+.wires{position:absolute;left:0;top:0;width:100%;z-index:2;pointer-events:none;overflow:visible}
+.wires path{fill:none;stroke:#3a3a36;stroke-width:1.6;transition:stroke .3s,opacity .3s,stroke-width .3s}
+.wires path.on{stroke:var(--c);stroke-width:2}body.wf .wires path:not(.on){opacity:.35}
+.wires circle{filter:drop-shadow(0 0 4px currentColor)}
+.hub{position:relative;z-index:2;width:84px;height:84px;margin:150px auto 0}
+.halo{position:absolute;inset:-8px;border-radius:30px;background:conic-gradient(from var(--ang),#E3FD20,#a78bff,#5df0a8,#8fb4ff,#ffb44d,#E3FD20);filter:blur(10px);opacity:.5;animation:spin 8s linear infinite}
+@keyframes spin{to{--ang:360deg}}
+.core{position:relative;width:84px;height:84px;border-radius:24px;background:#0b0b0a;border:1px solid var(--line);display:grid;place-items:center;overflow:hidden}
+.core img{width:62px;height:62px;object-fit:contain}
+.core.ping{animation:ping .6s ease-out}@keyframes ping{from{box-shadow:0 0 0 0 var(--pc)}to{box-shadow:0 0 0 14px transparent}}
+.cap{position:relative;z-index:2;text-align:center;color:var(--mut);font-size:13px;padding:14px 0 22px;min-height:52px}
+@media (max-width:700px){.cols{gap:8px}.col{padding:10px 8px}.tl{font-size:11px;padding:5px 6px}.circ{padding:18px 10px 0}}
+@media (prefers-reduced-motion:reduce){.halo{animation:none}}
+.beam{z-index:2;position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);overflow:visible;pointer-events:none;opacity:.85;transition:opacity .2s}
+.col:hover .beam,.card:hover .beam{opacity:1}
+.card{--c:#E3FD20;position:relative;overflow:visible!important}.card .ph{border-radius:21px 21px 0 0}.col>span{position:relative;z-index:1}
+.beam path{fill:none;animation:beam 6s linear infinite;animation-delay:var(--d,0s)}
+.beam .b{stroke:var(--c);stroke-width:6;opacity:.55;stroke-dasharray:10 90;--s:-12}
+.beam .t{stroke:var(--c);stroke-width:1;opacity:.35;stroke-dasharray:22 78;--s:0}
+.beam .n{stroke:var(--c);stroke-width:1.25;opacity:.7;stroke-dasharray:12 88;--s:-10}
+.beam .h{stroke:#fff;stroke-width:1.5;stroke-linecap:round;stroke-dasharray:4 96;--s:-18}
+.beam .b{stroke-dashoffset:-12}.beam .t{stroke-dashoffset:0}.beam .n{stroke-dashoffset:-10}.beam .h{stroke-dashoffset:-18}
+.beam .b{animation-name:bb}.beam .t{animation-name:bt}.beam .n{animation-name:bn}.beam .h{animation-name:bh}
+@keyframes bb{from{stroke-dashoffset:-12}to{stroke-dashoffset:-112}}@keyframes bt{from{stroke-dashoffset:0}to{stroke-dashoffset:-100}}
+@keyframes bn{from{stroke-dashoffset:-10}to{stroke-dashoffset:-110}}@keyframes bh{from{stroke-dashoffset:-18}to{stroke-dashoffset:-118}}
+.col:hover{border-color:rgba(255,255,255,.14)}
+@media (prefers-reduced-motion:reduce){.beam path{animation:none}.beam .t{stroke-dashoffset:-8}.beam .n{stroke-dashoffset:-18}.beam .b{stroke-dashoffset:-20}.beam .h{stroke-dashoffset:-26}}
+.dud{color:var(--neon);opacity:.9}.contact .dud{color:#fff}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.grid.deck{display:block;position:relative;perspective:1400px}
+.deck .card{position:absolute;left:50%;top:0;width:min(600px,78%);transform-origin:50% 60%;transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .7s,filter .7s;will-change:transform}
+.deck .card:hover{transform:var(--tf)}
+.deck .card.side{cursor:pointer;filter:brightness(.55)}
+.deck .card.side:hover{filter:brightness(.75);border-color:var(--line)}
+.deck-ui{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:26px}
+.deck-ui button{font:inherit;background:var(--ink2);color:var(--txt);border:1px solid var(--line);width:44px;height:44px;border-radius:50%;cursor:pointer;display:grid;place-items:center}
+.deck-ui button:hover{border-color:var(--neon);color:var(--neon)}
+.deck-ui button:focus-visible{outline:2px solid var(--neon);outline-offset:3px}
+.dots{display:flex;gap:8px}.dots i{width:8px;height:8px;border-radius:50%;background:#3a3a36;transition:background .3s,width .3s}.dots i.on{background:var(--neon);width:22px;border-radius:5px}
+.deck-hint{text-align:center;color:var(--mut);font-size:13px;margin-top:10px}
+@media (max-width:700px){.deck .card{width:86%}}
+@media (prefers-reduced-motion:reduce){.deck .card{transition:none}}
+.card.vid .ph{aspect-ratio:9/16}.card video{width:100%;height:100%;object-fit:cover;display:block}
+.deck[data-g=ia] .card{width:min(340px,62%)}
+/* experiencia */
+.xp{position:relative;padding-left:34px}
+.xp::before,.xp .fill{content:"";position:absolute;left:6px;top:0;bottom:0;width:2px;background:var(--line);border-radius:2px}
+.xp .fill{bottom:auto;height:0;background:linear-gradient(var(--neon),#a8c400);box-shadow:0 0 12px rgba(227,253,32,.5)}
+.xp-row{position:relative}
+.xp-row::before{content:"";position:absolute;left:-34px;top:30px;width:14px;height:14px;border-radius:50%;background:var(--ink);border:2px solid var(--line);transition:background .4s,border-color .4s,box-shadow .4s}
+.xp-row.lit::before{background:var(--neon);border-color:var(--neon);box-shadow:0 0 14px var(--neon)}
+.xp-row .when{transition:color .4s}.xp-row:not(.lit) .when{color:var(--mut)}
+
+.xp{border-top:1px solid var(--line)}
+.xp-row{display:grid;grid-template-columns:160px 1fr 1.4fr;gap:24px;padding:26px 0;border-bottom:1px solid var(--line)}
+.xp-row .when{color:var(--neon);font-weight:700}
+.xp-row h3{font-weight:700;font-size:18px}
+.xp-row p{color:var(--mut);font-size:15px}
+/* contacto */
+.contact{text-align:center;background:var(--neon);color:var(--ink);border-radius:36px;padding:90px 24px;margin:0 24px 40px}
+.contact .label{color:var(--ink)}
+.contact h2{font-size:clamp(52px,10vw,140px)}
+.contact .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.contact .btn.dark{background:var(--ink);color:var(--neon)}
+.contact .btn.ghost{border-color:var(--ink);color:var(--ink)}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:10px 0 40px}
+.toast{position:fixed;bottom:24px;left:50%;translate:-50% 120px;background:var(--txt);color:var(--ink);padding:12px 20px;border-radius:999px;font-weight:700;transition:translate .3s;z-index:30}
+.toast.show{translate:-50% 0}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.blob{animation:none}.reveal{opacity:1;transform:none}}
+@media (max-width:860px){
+ .nav nav{display:none}.nav .btn{margin-left:auto}
+ .about{grid-template-columns:1fr}
+ .grid{grid-template-columns:1fr}.card.big{grid-column:auto}.card.big .ph{aspect-ratio:16/10}
+ .xp-row{grid-template-columns:1fr;gap:6px}
+ section{padding:80px 0}
+}
+</style>
+</head>
+<body>
+<header><div class="nav">
+ <a class="me" href="#">Jeanette Mazadourian<small>Diseño gráfico y digital</small></a>
+ <nav><a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Webs</a><a href="#branding">Branding</a><a href="#ia">IA</a><a href="#experiencia">Experiencia</a><a href="#contacto">Contacto</a></nav>
+ <a class="btn neon" href="#contacto">Hablemos</a>
+</div></header>
+
+<section class="hero">
+ <canvas id="orb" aria-hidden="true"></canvas><div class="orbfb" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
+ <div class="hero-in">
+  <div class="kicker">Diseñadora gráfica y digital · Málaga</div>
+  <h1>Jeanette<br>Mazadourian</h1>
+  <div class="year">Portfolio 2026</div>
+  <p class="lead">Diseño marcas, webs y contenido que hacen crecer negocios.<br><b>+10 años de oficio</b>, ahora potenciados con IA.</p>
+  <div class="ctas"><a class="btn neon" href="#proyectos">Ver proyectos</a><a class="btn ghost" href="https://linkedin.com/in/jeanette-mazadourian" target="_blank" rel="noopener">Ver LinkedIn</a></div>
+  <div><p class="status" aria-live="polite"><i></i><span id="st">Esperando tu idea</span></p></div>
+ </div>
+</section>
+
+<section id="sobre-mi"><div class="wrap">
+ <div class="circ" id="circ">
+  <div class="cols" role="group" aria-label="Herramientas por área">
+   <button class="col" style="--c:#E3FD20" data-cap="Diseño: la marca y todo lo visual"><span class="bl">Diseño</span><span class="tl">Figma</span><span class="tl">Illustrator</span><span class="tl">Photoshop</span><span class="tl">InDesign</span><span class="tl">Branding</span><span class="tl">Identidad visual</span><span class="tl">UX/UI</span><span class="tl">Packaging</span><span class="tl">Fotografía de producto</span></button>
+   <button class="col" style="--c:#a78bff" data-cap="Vídeo e IA: reels y contenido que se mueve"><span class="bl">Vídeo &amp; IA</span><span class="tl">Premiere</span><span class="tl">Blender</span><span class="tl">Render 3D</span><span class="tl">CapCut</span><span class="tl">Higgsfield</span><span class="tl">Nano Banana</span><span class="tl">ChatGPT</span><span class="tl">Claude</span><span class="tl">Claude Code</span></button>
+   <button class="col" style="--c:#5df0a8" data-cap="Web: todo se convierte en tu página"><span class="bl">Web</span><span class="tl">WordPress</span><span class="tl">Shopify</span><span class="tl">GitHub</span><span class="tl">Vercel</span><span class="tl">Landing pages</span></button>
+  </div>
+  <p class="cap" id="cap" aria-live="polite">Todo se conecta en un mismo proyecto</p>
+ </div>
+ <div class="aboutcard reveal">
+  <div>
+   <div class="label">Sobre mí &amp; herramientas</div>
+   <h2 class="h2s">Diseño de marca unido a webs reales.</h2>
+   <p>Diseñadora gráfica y digital con más de 10 años de experiencia en branding, identidad visual y diseño web. Fundadora de <a href="https://negangraff.com" style="color:var(--neon)">NeganGraff</a>, donde creo landing pages, vídeos y contenido para redes con inteligencia artificial.</p>
+   <div class="ctas2"><a class="btn neon" href="cv-jeanette-mazadourian.pdf" download>Descargar CV</a><a class="btn ghost" href="https://linkedin.com/in/jeanette-mazadourian" target="_blank" rel="noopener">LinkedIn</a></div>
+  </div>
+  <div class="langs"><span class="bl">Idiomas</span><span class="hl">Español (nativo)</span><span class="hl">Inglés (básico)</span></div>
+ </div>
+</div></section>
+
+<div id="proyectos"></div>
+<section class="div"><div class="wrap">
+ <div class="dhead"><div><div class="num">01 / Webs &amp; landing pages</div><h2>Webs para negocios</h2></div><p>Páginas claras y rápidas, pensadas para que el cliente entienda qué hacés y te escriba.</p></div>
+ <div class="grid" data-g="web"></div>
+</div></section>
+<section class="div" id="branding"><div class="wrap">
+ <div class="dhead"><div><div class="num">02 / Branding &amp; identidad</div><h2>Marcas con personalidad</h2></div><p>Logo, paleta, tipografías y piezas digitales para que la marca se reconozca en todos lados.</p></div>
+ <div class="grid" data-g="branding"></div>
+</div></section>
+<section class="div" id="ia"><div class="wrap">
+ <div class="dhead"><div><div class="num">03 / Vídeo, IA y Blender</div><h2>Creatividad con IA</h2></div><p>Reels, animaciones 3D en Blender y campañas creadas con IA, con dirección de arte de diseñadora.</p></div>
+ <div class="grid" data-g="ia"></div>
+</div></section>
+
+<section id="experiencia"><div class="wrap">
+ <div class="label">Experiencia</div>
+ <h2>Recorrido</h2>
+ <div class="xp"><span class="fill" aria-hidden="true"></span>
+  <div class="xp-row reveal"><div class="when">2020 — Hoy</div><h3>Fundadora y diseñadora digital · NeganGraff</h3><p>Identidad visual, branding, landing pages y vídeos para redes con IA.</p></div>
+  <div class="xp-row reveal"><div class="when">2018 — 2020</div><h3>Diseñadora gráfica · Cuponstar</h3><p>Adaptación de landing pages a la identidad de cada marca, cupones y promociones digitales.</p></div>
+  <div class="xp-row reveal"><div class="when">2013 — 2018</div><h3>Diseñadora gráfica · Calzados Cliff</h3><p>Packaging, fotografía de producto y piezas gráficas.</p></div>
+ </div>
+</div></section>
+
+<section class="contact" id="contacto">
+ <div class="label">Contacto</div>
+ <h2>¿Hacemos algo juntos?</h2>
+ <div class="ctas">
+  <button class="btn dark" id="copy" style="border:0;cursor:pointer;font:inherit;font-weight:700">Copiar mi email</button>
+  <a class="btn ghost" href="https://www.behance.net/jeanettemagali" target="_blank" rel="noopener">Behance</a>
+  <a class="btn ghost" href="https://negangraff.com" target="_blank" rel="noopener">NeganGraff</a>
+ </div>
+</section>
+<footer>© 2026 Jeanette Mazadourian · Málaga, España</footer>
+<div class="toast" id="toast">¡Email copiado!</div>
+
+<script>
+const P=[
+ ["limonderia","La Limondería","Reel animado en Blender, con mi voz clonada con IA.",["blender","ia"],"video/limonderia.mp4",0,1],
+ ["dona-joaquina","Doña Joaquina","Micro-drama para una pizzería, con mi imagen clonada con IA.",["ia","video"],"video/dona-joaquina.mp4",0,1],
+ ["agentes","Agentes de IA","Reel 3D en Blender que explica qué hace un agente de IA.",["blender","ia"],"video/agentes.mp4",0,1],
+ ["carnero-papa-noel","Hook navideño","Vídeo generado con IA para enganchar en los primeros segundos.",["ia","video"],"video/carnero-papa-noel.mp4",0,1],
+ ["ampliamente-cine","AmpliaMente en cine","Reel 3D renderizado con estilo de títulos de película.",["render","video"],"video/ampliamente-cine.mp4",0,1],
+ ["creations-jni","Creations by Jni","Reel de identidad con el logo en neón para una clienta.",["render","video"],"video/creations-jni.mp4",0,1],
+ ["antes-google","Antes: Google","Reel de motion graphics con tipografía animada.",["video"],"video/antes-google.mp4",0,1],
+ ["intro-logo","Intro de logo","Animación del logo para abrir vídeos.",["render","video"],"video/intro-logo.mp4",0,1],
+ ["ampliamente","AmpliaMente 2.0","Marca y web para un servicio de asistencia virtual.",["branding","web"],"https://www.behance.net/gallery/256403029/Ampliamente-20-Branding-Web-Design"],
+ ["curtiembre-juan-cefalo","Curtiembre Juan Céfalo","Web de catálogo para una curtiembre argentina fundada en 1973.",["web"],"https://curtiembrejuancefalo.com"],
+ ["dear-and-dream","Dear & Dream","Marca propia de invitaciones digitales de boda.",["branding","web"],"https://dearandream.com"],
+ ["atomik-ignix","Atomik Ignix","Campaña 360 conceptual para una carrera urbana, creada con IA.",["ia"],"https://www.behance.net/gallery/257480243/ATOMIK-IGNIX-Campana-360-creada-con-IA",0,1],
+ ["negangraff","NeganGraff","La marca y la web de mi propio estudio.",["branding","web"],"https://www.behance.net/gallery/146391545/Negangraff-Branding-Web-Design"],
+ ["alma-animalia","Alma Animalia","Marca y diseño digital para nutrición animal.",["branding"],"https://www.behance.net/gallery/256433471/ALMA-ANIMALIA-Branding-y-diseno-digital"],
+ ["sonrisas-velez","Sonrisas Vélez","Marca y diseño digital para una clínica dental.",["branding"],"https://www.behance.net/gallery/174536573/Sonrisas-Vlez-Branding-Diseno-Digital"],
+ ["beltaine","Beltaine","Marca y diseño digital para un centro de estética.",["branding"],"https://www.behance.net/gallery/256435241/BELTAINE-Branding-y-diseno-digital"],
+ ["alamos-dental","Alamos Dental Clinic","Marca e identidad visual para una clínica dental.",["branding"],"https://www.behance.net/gallery/178717175/Alamos-Dental-Clinic-Branding-e-identidad-visual"]
+];
+const L={web:"Web",branding:"Branding",ia:"IA",blender:"Blender",render:"Render 3D",video:"Vídeo"};
+const card=([s,n,d,t,h,big,v])=>`<a class="card reveal${big?" big":""}${v?" vid":""}" href="${h}" target="_blank" rel="noopener"><div class="ph">${v?`<video src="video/${s}.mp4" poster="video/${s}.jpg" muted loop playsinline preload="none" aria-label="${n}"></video>`:`<img src="img/${s}.webp" alt="${n}" loading="lazy">`}</div><div class="info"><h3>${n}<i class="go" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></h3><p>${d}</p><div class="tags">${t.map(x=>`<span>${L[x]}</span>`).join("")}</div></div></a>`;
+document.querySelectorAll(".grid[data-g]").forEach(g=>{const f=g.dataset.g;g.innerHTML=P.filter(p=>(f==="branding"?p[3][0]==="branding"&&!p[3].includes("web"):(f==="ia"?(p[3].includes("ia")||p[6]):p[3].includes(f)))).map(card).join("")});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+document.getElementById("copy").onclick=()=>{navigator.clipboard.writeText("jeanettemazadourian@gmail.com");const t=document.getElementById("toast");t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200)};
+</script>
+<svg class="wires" id="wires" aria-hidden="true"></svg>
+<script src="orbe.js"></script>
+<script src="circuito.js"></script>
+<script src="beam.js"></script>
+<script src="scramble.js"></script>
+<script src="deck.js"></script>
+<script>(()=>{const x=document.querySelector('.xp');if(!x)return;const f=x.querySelector('.fill'),rows=[...x.querySelectorAll('.xp-row')];
+const up=()=>{const r=x.getBoundingClientRect(),m=innerHeight*.6,h=Math.max(0,Math.min(r.height,m-r.top));f.style.height=h+'px';
+rows.forEach(w=>w.classList.toggle('lit',w.getBoundingClientRect().top+30<=m))};addEventListener('scroll',up,{passive:true});addEventListener('resize',up);up()})();</script>
+</body>
+</html>
